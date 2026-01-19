@@ -17,7 +17,7 @@
 
 - 🤝 I’m looking for help with **Advanced ML Models & Deployment (Streamlit / Desktop Apps)**
 
-- 💬 Ask me about **react**
+- 💬 Ask me about **Python**
 
 - 📫 How to reach me **rutika022003@gmail.com**
 
