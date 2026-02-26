@@ -9,7 +9,7 @@
   <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="500" alt="Coding GIF"/>
 </p>
 
-- 🔭 I’m currently working on [Customer Churn Prediction System](https://github.com/rutikaTechLab/customer-churn-prediction)
+- 🔭 I’m a Computer Science Engineer
 
 - 🌱 I’m currently learning **Data Science**
 
