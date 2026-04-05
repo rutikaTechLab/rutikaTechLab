@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Rutika Patel</h1>
-<h3 align="center">A Passionate Data Analyst & Machine Learning Enthusiast</h3>
+<h3 align="center">Computer Science Engineer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rutikatechlab&label=Profile%20views&color=0e75b6&style=flat" alt="rutikaTechLab" /> </p>
 
