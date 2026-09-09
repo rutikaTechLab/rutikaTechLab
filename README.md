@@ -1,41 +1,200 @@
-<h1 align="center">Hi 👋, I'm Rutika Patel</h1>
-<h3 align="center">Computer Science Engineer</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rutikatechlab&label=Profile%20views&color=0e75b6&style=flat" alt="rutikaTechLab" /> </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:05001A,20:16004D,45:4B0082,70:8A2BE2,100:00E5FF&text=RUTIKA%20PATEL&fontSize=65&fontColor=FFFFFF&fontAlignY=35&animation=twinkling&desc=SOFTWARE%20DEVELOPER%20%E2%80%A2%20WEB%20DEVELOPER&descSize=20&descAlignY=58&descColor=E6E6FA" width="100%"/>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rutikaTechLab" alt="rutikaTechLab" /></a> </p>
+
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=25&duration=1800&pause=500&color=00E5FF&center=true&vCenter=true&width=900&height=70&lines=%E2%9A%A1+WELCOME+TO+MY+DIGITAL+SPACE+%E2%9A%A1;%F0%9F%91%A9%F0%9F%92%BB+SOFTWARE+DEVELOPER;%F0%9F%8C%90+WEB+DEVELOPER;%F0%9F%A4%96+BUILDING+WITH+AI;%F0%9F%9A%80+TURNING+IDEAS+INTO+REAL+APPLICATIONS" />
 
 <p align="center">
-  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="500" alt="Coding GIF"/>
+  <img src="https://github.com/raghavk16/raghavk16/blob/master/coderman.gif" width="500" alt="Coding GIF"/>
 </p>
 
-- 🔭 I’m a Computer Science Engineer
+<img src="https://img.shields.io/badge/⚡_BUILDING-REAL_WORLD_APPS-00E5FF?style=for-the-badge&labelColor=090018"/>
+<img src="https://img.shields.io/badge/🤖_AI-POWERED-8A2BE2?style=for-the-badge&labelColor=090018"/>
+<img src="https://img.shields.io/badge/🚀_ALWAYS-LEARNING-FF1493?style=for-the-badge&labelColor=090018"/>
 
-- 🌱 I’m currently learning **Data Science**
+<br>
 
-- 👯 I’m looking to collaborate on **Data Analytics & Machine Learning Projects**
+---
 
-- 🤝 I’m looking for help with **Advanced ML Models & Deployment (Streamlit / Desktop Apps)**
+<div align="center">
+<br>
 
-- 💬 Ask me about **Python**
+# 🛠️ Tech Stack
 
-- 📫 How to reach me **rutika022003@gmail.com**
-
-- ⚡ Fun fact **I turn real-world problems into data-driven solutions… and yes, I’m funny too!**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,php,react,bootstrap,mysql,mongodb,git,github,vscode,postman&perline=7"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-<a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="powerbi" width="40" height="40"/> </a>
-<a href="https://www.tableau.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Tableau_Logo.png"
-     alt="tableau" height="40"/>
-</a> </p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=cpp,matlab,opencv,pytorch,tensorflow&perline=5"/>
+</p>
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2200&pause=800&color=FF69B4&center=true&vCenter=true&width=700&lines=Python+%E2%80%A2+Java+%E2%80%A2+JavaScript;HTML+%E2%80%A2+CSS+%E2%80%A2+React;MySQL+%E2%80%A2+MongoDB+%E2%80%A2+PostgreSQL;Git+%E2%80%A2+GitHub+%E2%80%A2+VS+Code+%E2%80%A2+Postman"/>
+
+</div>
+
+---
 
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rutikatechlab&show_icons=true&locale=en&layout=compact" alt="rutikatechlab" /></p>
+<div align="center">
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rutikatechlab&show_icons=true&locale=en" alt="rutikatechlab" /></p>
+# 🚀 `PROJECTS.EXPLORE()`
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2000&pause=600&color=00E5FF&center=true&vCenter=true&width=700&lines=%3E+Scanning+project+database...;%3E+Projects+found%3A+04;%3E+Opening+Project+Lab..."/>
+
+</div>
+
+<br>
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+<h2 align="center">🌱 EcoTrace AI</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/REACT-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+
+</div>
+
+<br>
+
+A modern application designed around calculating and tracking environmental impact.
+
+**Stack**
+
+`React.js` `Python` `Flask` `SQLite` `Tailwind CSS`
+
+</td>
+
+<td width="50%" valign="top">
+
+<h2 align="center">🧠 MindMirror AI</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+
+</div>
+
+<br>
+
+An interactive Python application created with Streamlit and SQLite.
+
+**Stack**
+
+`Python` `Streamlit` `SQLite`
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+<h2 align="center">🛒 E-Commerce Web App</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+
+</div>
+
+<br>
+
+A responsive web application for hardware products and PC repair services.
+
+**Stack**
+
+`HTML` `CSS` `JavaScript` `PHP` `MySQL`
+
+</td>
+
+<td width="50%" valign="top">
+
+<h2 align="center">💰 Personal Finance App</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+
+</div>
+
+<br>
+
+A simple application designed to help users organize and understand their finances.
+
+**Stack**
+
+`Python` `JavaScript` `HTML` `CSS`
+
+</td>
+
+</tr>
+</table>
+
+---
+
+# 🐍 `GITHUB_SNAKE`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="98%"/>
+
+</div>
+
+---
+
+<div align="center">
+<br> 
+  
+# ✨ `BEYOND_THE_CODE`
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2400&pause=700&color=FF69B4&center=true&vCenter=true&width=750&lines=Curious+Mind+%F0%9F%A7%A0;Creative+Builder+%F0%9F%8E%A8;Problem+Solver+%F0%9F%A7%A9;Continuous+Learner+%F0%9F%8C%B1;Future+Software+Engineer+%F0%9F%9A%80"/>
+
+<br>
+
+### 💜 Building isn't just about code.
+
+### It's about turning an idea into something real.
+
+</div>
+
+---
+
+# 📡 `CONNECT`
+
+<div align="center">
+
+<a href="https://github.com/rutikaTechLab">
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="linkedin.com/in/rutikapatel21">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2000&pause=600&color=00E5FF&center=true&vCenter=true&width=700&lines=Open+to+Software+Development+Opportunities+%F0%9F%9A%80;Let's+build+something+amazing+together!+%E2%9C%A8"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:00E5FF,30:6C63FF,65:8A2BE2,100:05001A&section=footer&animation=twinkling" width="100%"/>
+
+</div>
